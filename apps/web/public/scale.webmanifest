@@ -1,0 +1,30 @@
+{
+  "name": "Phone Scale",
+  "short_name": "Phone Scale",
+  "description": "Weigh small objects using your phone's vibration motor and motion sensors.",
+  "start_url": "/scale",
+  "scope": "/scale",
+  "display": "standalone",
+  "background_color": "#2563eb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/scale-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/scale-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/scale-icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
